@@ -1,0 +1,36 @@
+{
+  "phrase": {
+    "id": 785,
+    "kanji": "日進月歩",
+    "reading": "にっしんげっぽ",
+    "romaji": "Nisshin geppo",
+    "literal": "Daily advance, monthly steps",
+    "meaning": "Rapid, continual progress"
+  },
+  "images_google_flow": {
+    "model": "Nano Banana 2.1, 9:16, x1",
+    "finished": "Handmade layered papercraft diorama, thick cotton washi paper, 8 layers with real gaps between them, sharp origami folds and visible paper creases, cut-paper edges with slight fibre texture, warm key light from the top left casting soft shadows between layers, shallow depth of field, matte paper, no glossy surfaces, no text, no letters, no numbers, no logos, vertical 9:16 composition, subject centred in the middle third. The diorama stands on an open book page, like a pop-up book, resting on a dark wooden table, warm blurred room behind. Japanese theme. Subject: a winding stepped stone path that climbs upward in clear stairs from the bottom left to the upper right, and along it a row of five small paper vehicles that improve step by step: a wooden handcart, a rickshaw, a bicycle, a little steam train and at the top a sleek white bullet train. Background layer: a plain round vermilion paper sun disc with NO rays and NO stripes, on a soft cream and pale blue washi sky with layered paper clouds, behind a layered snow-capped Mount Fuji. Mid layers: a red torii gate beside the path, rolling paper hills in soft greens, a small wooden workshop with a sliding shoji door. Foreground layer: pink cherry blossom branches and curling blue paper river waves. Palette: vermilion red, washi cream, indigo blue, sakura pink. Small props: tiny paper lanterns, a few drifting paper petals.",
+    "flat_edit_of_finished": "Image 1 is the finished pop-up scene. Make the BEFORE state of this pop-up book: the moment before the page is opened up. Keep exactly: the camera angle and framing, the open book at the bottom, the dark wooden table, the blurred room, the cream washi sky with the plain round vermilion sun and paper clouds in the upper half, and the warm light from the top left. Change: remove everything that stands up between the sky and the book. Mount Fuji, the green hills, the torii gate, the wooden house, the bullet train, the steam train, the bicycle, the rickshaw, the handcart, the stone stairs, the cherry blossom branches, the red paper layers, the lanterns and the blue waves are no longer standing. Instead they lie folded completely flat on the open book page, as thin overlapping paper cut-out shapes (grey, green, vermilion, pink, indigo and cream) pressed flat against the page with fold creases, seen in steep perspective so they occupy only a thin band on the page surface. The middle of the frame shows only the paper sky card continuing down to the book. Nothing stands upright. No new objects, no text. Vertical 9:16.",
+    "scene_style_prefix": "Same handmade layered papercraft world as Image 1: thick matte cotton washi paper, real gaps between layers, sharp origami folds, cut-paper edges with fibre texture, warm key light from the top left, shallow depth of field, same palette (vermilion red, washi cream, indigo blue, sakura pink, soft greens), same plain round vermilion sun with no rays. No text, no letters, no numbers, no logos. Vertical 9:16.",
+    "scenes": {
+      "workshop (ref: finished)": "Scene 1, close-up inside the little wooden workshop with the sliding shoji door: a small papercraft craftsman (simple folded-paper figure, indigo happi coat, white headband, round face, dot eyes, friendly smile) kneels at a low workbench building the paper wooden handcart, tiny paper hammer and wood shavings, a blank paper wall calendar beside him with one page curling as it tears off, the stone stairs visible through the open door. Cosy, curious mood.",
+      "staircase (ref: workshop)": "Close-up camera, low angle looking straight up a steep winding paper stone staircase that fills the whole frame: on the bottom step a wooden handcart, one step up a rickshaw, next step a bicycle, then a little steam train puffing cotton-paper smoke, each higher step brighter and newer. Above each step hangs a small cut-paper moon on a thread, going from thin crescent to half moon to full moon. Cherry petals drifting. Feels like a journey upward.",
+      "bullet train (ref: finished)": "Scene 3, dynamic side view: the sleek white paper bullet train racing along the green paper hills past snow-capped Mount Fuji, layered paper speed streaks behind it, cherry blossom petals swirling in its wake, the vermilion sun above, the torii gate blurred in the foreground. Exciting, fast, triumphant.",
+      "finale (ref: workshop)": "Medium close-up: the craftsman stands proudly on the top step of a paper stone staircase right next to a sleek white paper bullet train, one hand raised waving at the camera, big happy smile, paper cherry blossom petals bursting around him like confetti, snow-capped paper Mount Fuji and a plain round vermilion paper sun behind him, golden warm light. Joyful, proud, celebratory."
+    }
+  },
+  "reveal_google_flow": {
+    "mode": "Video > Frames, Omni 1.2 Flash, 9:16, 720p, 8 s (Start = flat, End = finished)",
+    "motion": "Open like a pop-up book: the paper layers unfold and rise from the flat page one by one, back to front, hinging on their folds, creases catching the warm light. First Mount Fuji and the hills lift, then the torii gate and the little wooden house, then the stone stairs fold up step by step, then the vehicles pop up in order from the handcart to the rickshaw, the bicycle, the steam train and finally the bullet train, then the cherry blossom branches and the blue waves curl up in front. Locked-off camera, slight push-in at the end. The sun, the sky card, the open book and the table stay exactly the same. No new objects appear and nothing morphs. No text. Soft paper rustle and fold sounds."
+  },
+  "voice_elevenlabs_v4": {
+    "jp.mp3   (Kaori, ja)": "にっしん、げっぽ。",
+    "lit.mp3  (Liam, en)": "[curious] Literally? Daily advance, monthly steps.",
+    "guess.mp3 (Liam)": "[curious] Can you guess what it means? Follow the path.",
+    "steps.mp3 (Liam)": "Day one, it's a wooden handcart. [short pause] Every month, one more step. A rickshaw, a bicycle, a steam train...",
+    "bullet.mp3 (Liam)": "[excited] Until one day... it's a bullet train!",
+    "mean.mp3 (Liam)": "[excited] It means rapid, continual progress. Every single day, a little better.",
+    "cta.mp3  (Liam)": "[warm] Comment one thing you got better at this month."
+  },
+  "music_elevenlabs_music_v2_5": "Instrumental only, no vocals, about 30 seconds. Bright, uplifting Japanese lo-fi: plucked koto melody and airy shakuhachi phrases over soft taiko pulses, warm Rhodes chords and a light hip-hop beat around 88 BPM. Starts gentle and builds steadily in energy, like steady progress, ending on a clean resolved chord."
+}
